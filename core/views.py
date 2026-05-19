@@ -531,3 +531,8 @@ def healy_chat(request):
             })
             
     return JsonResponse({'status': 'error', 'reply': 'Invalid request'})
+
+@login_required
+def game(request):
+    """Renders the Health gamification page"""
+    return render(request, 'core/game.html')
