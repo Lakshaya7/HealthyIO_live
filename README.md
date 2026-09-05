@@ -68,5 +68,5 @@ cd healthyio* Python 3.10+ installed
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/yourusername/healthyio.git](https://github.com/yourusername/healthyio.git)
+git clone [https://github.com/Lakshaya7/healthyio.git](https://github.com/Lakshaya7/healthyio.git)
 cd healthyio
