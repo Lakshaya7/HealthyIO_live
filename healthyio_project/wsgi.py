@@ -16,6 +16,10 @@ from django.core.wsgi import get_wsgi_application
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
+# Also add apps directory explicitly
+APPS_DIR = os.path.join(PROJECT_ROOT, 'core')
+if APPS_DIR not in sys.path:
+    sys.path.insert(0, APPS_DIR)
 
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'healthyio_project.settings')
 
