@@ -19,7 +19,7 @@ if PROJECT_ROOT not in sys.path:
 # Also add apps directory explicitly
 APPS_DIR = os.path.join(PROJECT_ROOT, 'core')
 if APPS_DIR not in sys.path:
-    sys.path.insert(0, APPS_DIR)  # noqa: E501
+    sys.path.insert(0, APPS_DIR)  # force render rebuild
 
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'healthyio_project.settings')
 
